@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://boj8oi4libhy"]
+
+[ext_resource type="Script" uid="uid://mvwj4w5la3np" path="res://scripts/krish.gd" id="1_y7cpc"]
+[ext_resource type="Texture2D" uid="uid://b0o3dld2h6fhl" path="res://assets/krishThumbsUp.jpg" id="2_34myj"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gtkgi"]
+size = Vector2(167.99998, 167.99998)
+
+[node name="krish" type="CharacterBody2D" unique_id=768962672]
+scale = Vector2(0.79929245, 0.79929245)
+script = ExtResource("1_y7cpc")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2065648640]
+scale = Vector2(0.251497, 0.251497)
+texture = ExtResource("2_34myj")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1719525297]
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("RectangleShape2D_gtkgi")

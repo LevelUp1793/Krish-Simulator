@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://c6mgc4rnqx733"]
+
+[ext_resource type="PackedScene" uid="uid://c7oeesvypr8ij" path="res://scenes/test_block.tscn" id="1_yqjtg"]
+[ext_resource type="PackedScene" uid="uid://boj8oi4libhy" path="res://scenes/krish.tscn" id="2_yqjtg"]
+
+[node name="game" type="Node2D" unique_id=155554642]
+
+[node name="ground" parent="." unique_id=1282300280 instance=ExtResource("1_yqjtg")]
+position = Vector2(704, 544)
+scale = Vector2(6.714084, 0.5937496)
+
+[node name="krish" parent="." unique_id=768962672 instance=ExtResource("2_yqjtg")]
+position = Vector2(687, 390)
+
+[node name="Camera2D" type="Camera2D" parent="krish" unique_id=665170903]
+position = Vector2(1.2511292, -77.5686)
